@@ -6,7 +6,9 @@
 
 I have 5 years of experience building web apps and APIs with TypeScript, React and Node.js. I worked on remote teams at Smodin and TopDevSpace.
 
-In October 2023, I started working on what became [Parhako](https://parhako.com). I built the user API for an on-demand tutoring prototype, then led engineering on our first product, an exam prep platform used by 2,500+ students.
+In October 2023, I started working on what became [Parhako](https://parhako.com). I prototyped an on-demand tutoring service and used my [React Native](https://github.com/faraz-35/mobile-app-placeholder) and [AWS SAM](https://github.com/faraz-35/serverless-placeholder-backend) starter templates to test different architectures.
+
+I later led a team of 3 building an exam prep platform for 2,500+ students. I mentored engineers through code reviews and built AI agents that generated 11,000+ practice questions.
 
 I am looking for a long-term remote role as a full-stack engineer. [Portfolio](https://faraz-35.vercel.app/) · [Résumé (PDF)](https://faraz-35.vercel.app/s-m-faraz-shah-resume.pdf)
 
