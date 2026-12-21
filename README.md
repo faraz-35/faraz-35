@@ -4,7 +4,9 @@
   <img alt="S M Faraz Shah — Full-Stack Software Engineer" src="https://raw.githubusercontent.com/faraz-35/faraz-35/main/assets/banner-dark.svg" width="100%">
 </picture>
 
-I have 5 years of experience building web apps and APIs with TypeScript, React and Node.js. I led engineering at [Parhako](https://parhako.com), an exam prep platform used by 2,500+ students. Before that, I worked on remote teams at Smodin and TopDevSpace.
+I have 5 years of experience building web apps and APIs with TypeScript, React and Node.js. I worked on remote teams at Smodin and TopDevSpace.
+
+In October 2023, I started working on what became [Parhako](https://parhako.com). I built the user API for an on-demand tutoring prototype, then led engineering on our first product, an exam prep platform used by 2,500+ students.
 
 I am looking for a long-term remote role as a full-stack engineer. [Portfolio](https://faraz-35.vercel.app/) · [Résumé (PDF)](https://faraz-35.vercel.app/s-m-faraz-shah-resume.pdf)
 
