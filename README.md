@@ -4,7 +4,9 @@
   <img alt="S M Faraz Shah — Full-Stack Software Engineer" src="https://raw.githubusercontent.com/faraz-35/faraz-35/main/assets/banner-dark.svg" width="100%">
 </picture>
 
-I build products end to end: frontend, APIs, infra. TypeScript, React/Next, Node, Postgres, AWS. I co-founded and ran [Parhako](https://parhako.com), an exam-prep platform (2,400+ users).
+I have 5 years of experience building web apps and APIs with TypeScript, React and Node.js. I led engineering at [Parhako](https://parhako.com), an exam prep platform used by 2,500+ students. Before that, I worked on remote teams at Smodin and TopDevSpace.
+
+I am looking for a long-term remote role as a full-stack engineer. [Portfolio](https://faraz-35.vercel.app/) · [Résumé (PDF)](https://faraz-35.vercel.app/s-m-faraz-shah-resume.pdf)
 
 ### Stack
 
@@ -14,7 +16,8 @@ I build products end to end: frontend, APIs, infra. TypeScript, React/Next, Node
 
 | Project | What it does |
 | --- | --- |
-| **[DayApp](https://github.com/faraz-35/dayapp)** | [macOS, Offline] Tasks and Notes App. Completed tasks write your journal automatically. Tauri 2 (Rust) + React + SQLite. |
+| **[DayApp](https://github.com/faraz-35/dayapp)** | Tasks, notes and goals for macOS, Windows and Linux. Completed tasks go into your journal automatically. Tauri 2 (Rust) + React + SQLite. |
+| **[Chess Engine](https://github.com/faraz-35/chess-engine)** | Play against Stockfish or Maia on macOS, then review each move and see where you went wrong. TypeScript + Python. |
 | **[SuperPaint](https://github.com/faraz-35/superpaint)** | [macOS] A drawing overlay across every screen — press ⌘⌥P and draw over anything. Swift + AppKit. |
 | **[Application Filler](https://github.com/faraz-35/application-filler)** | AI form-filler: a macOS global hotkey that fills any form, plus a Firefox extension where an agent fills whole forms on its own. |
 | **[Musical](https://github.com/faraz-35/musical)** | Sing-along English subtitles for YouTube songs. Python backend + Firefox extension, self-published with signed auto-updates. |
