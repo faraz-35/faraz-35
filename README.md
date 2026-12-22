@@ -6,7 +6,7 @@
 
 I have 5 years of experience building web apps and APIs with TypeScript, React and Node.js. I worked on remote teams at Smodin and TopDevSpace.
 
-In October 2023, I started working on what became [Parhako](https://parhako.com). I prototyped an on-demand tutoring service and used my [React Native](https://github.com/faraz-35/mobile-app-placeholder) and [AWS SAM](https://github.com/faraz-35/serverless-placeholder-backend) starter templates to test different architectures.
+In October 2023, I started working on what became [Parhako](https://parhako.com). I prototyped an on-demand tutoring service. I also created starter templates for [React Native apps](https://github.com/faraz-35/mobile-app-placeholder) and [serverless APIs built with AWS SAM](https://github.com/faraz-35/serverless-placeholder-backend).
 
 I later led a team of 3 building an exam prep platform for 2,500+ students. I mentored engineers through code reviews and built AI agents that generated 11,000+ practice questions.
 
@@ -22,6 +22,7 @@ I am looking for a long-term remote role as a full-stack engineer. [Portfolio](h
 | --- | --- |
 | **[DayApp](https://github.com/faraz-35/dayapp)** | Tasks, notes and goals for macOS, Windows and Linux. Completed tasks go into your journal automatically. Tauri 2 (Rust) + React + SQLite. |
 | **[Chess Engine](https://github.com/faraz-35/chess-engine)** | Play against Stockfish or Maia on macOS, then review each move and see where you went wrong. TypeScript + Python. |
+| **[Chess Book](https://github.com/faraz-35/chess-book)** | A digital adaptation of Andrew Soltis’s *What It Takes to Become a Chess Master* with narrated lessons and puzzles you solve on an interactive chessboard. [Open the book](https://chess-book-olive.vercel.app/) |
 | **[SuperPaint](https://github.com/faraz-35/superpaint)** | [macOS] A drawing overlay across every screen — press ⌘⌥P and draw over anything. Swift + AppKit. |
 | **[Application Filler](https://github.com/faraz-35/application-filler)** | AI form-filler: a macOS global hotkey that fills any form, plus a Firefox extension where an agent fills whole forms on its own. |
 | **[Musical](https://github.com/faraz-35/musical)** | Sing-along English subtitles for YouTube songs. Python backend + Firefox extension, self-published with signed auto-updates. |
