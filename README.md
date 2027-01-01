@@ -4,13 +4,11 @@
   <img alt="S M Faraz Shah — Full-Stack Software Engineer" src="https://raw.githubusercontent.com/faraz-35/faraz-35/main/assets/banner-dark.svg" width="100%">
 </picture>
 
-I have 5 years of experience building web apps and APIs with TypeScript, React and Node.js. I worked on remote teams at Smodin and TopDevSpace.
+I have 5 years of experience building web apps and APIs with TypeScript, React.js, Next.js, Node.js and Supabase.
 
-In October 2023, I started working on what became [Parhako](https://parhako.com). I prototyped an on-demand tutoring service. I also created starter templates for [React Native apps](https://github.com/faraz-35/mobile-app-placeholder) and [serverless APIs built with AWS SAM](https://github.com/faraz-35/serverless-placeholder-backend).
+I worked on [Parhako](https://parhako.com). I also created starter templates for [React Native apps](https://github.com/faraz-35/mobile-app-placeholder) and [serverless APIs built with AWS SAM](https://github.com/faraz-35/serverless-placeholder-backend).
 
-I later led a team of 3 building an exam prep platform for 2,500+ students. I mentored engineers through code reviews and built AI agents that generated 11,000+ practice questions.
-
-I am looking for a long-term remote role as a full-stack engineer. [Portfolio](https://faraz-35.vercel.app/) · [Résumé (PDF)](https://faraz-35.vercel.app/s-m-faraz-shah-resume.pdf)
+[Portfolio](https://faraz-35.vercel.app/) · [Résumé (PDF)](https://faraz-35.vercel.app/s-m-faraz-shah-resume.pdf)
 
 ### Stack
 
@@ -29,14 +27,6 @@ I am looking for a long-term remote role as a full-stack engineer. [Portfolio](h
 | **[Writing Partner](https://github.com/faraz-35/writing)** | An agent reads your draft alongside you and points at weak lines. Never writes for you. |
 | **[Five Lessons](https://github.com/faraz-35/five-lessons)** | AI-generated 5-min math/CS lessons, read in a Capacitor Android app. |
 | **[Knowledge Feed](https://github.com/faraz-35/knowledge-feed)** | An "infinite scroll" reading app pulling from curated APIs and data sources. |
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=faraz-35&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=58a6ff&amp;text_color=c9d1d9&amp;langs_count=8">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=faraz-35&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=0969da&amp;text_color=57606a&amp;langs_count=8">
-    <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faraz-35&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=58a6ff&amp;text_color=c9d1d9&amp;langs_count=8">
-  </picture>
-</div>
 
 ### Reach me
 
